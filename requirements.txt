@@ -1,0 +1,9 @@
+pandas>=2.0
+pyarrow>=14
+numpy>=1.24
+requests>=2.31
+scikit-learn>=1.3        # E4 (BM25)
+matplotlib>=3.7          # figures
+torch>=2.1               # E2, E4 (GPU recommended)
+transformers>=4.40       # E2 (MMS-LID), E4 (MMS-1b-all, mE5)
+# ffmpeg and ffprobe must be on the PATH

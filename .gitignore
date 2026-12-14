@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+# data lives in the research data repository, not on GitHub
+media/
+*.parquet
+*.opus
+*.mp4
